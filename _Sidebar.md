@@ -1,3 +1,4 @@
-# Hardware
+# Descripción
 
-## Software
+## Hardware
+### Software
