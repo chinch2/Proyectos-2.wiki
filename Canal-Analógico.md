@@ -1,0 +1,1 @@
+Consta de un acelerómetro de 2 ejes los cuales son acondicionados para poder introducir datos por puerto serial al software a través del micro.
