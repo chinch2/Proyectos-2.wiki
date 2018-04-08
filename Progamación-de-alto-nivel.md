@@ -56,5 +56,10 @@ Para colaborar con la sensibilidad del movimiento de la mira y debido a que los 
 
       yl = map(yp1, 900, 2611, height, 0);`
 
-4. Escudo: Para tener protección contra el ataque de los targets, se implementó un escudo que va a recibir el disparo de los targets en caso de ser activado, éste se activará activando el sensor infrarrojo que se está en el protoboard, al acercar a 1mm aprox. una superficie preferiblemente blanca, el sensor digital, a través del micro, cambiará y subirá la bandera del mismo en el código, activando el escudo, sin embargo, tanto el escudo como la vida tienen 5 puntos cada uno, al perder todos los puntos de escudo por cada disparo recibido, no se podrá cubrir con el escudo y los disparos recibidos serán pérdida de puntos directamente.   
+4. Escudo: Para tener protección contra el ataque de los targets, se implementó un escudo que va a recibir el disparo de los targets en caso de ser activado, éste se activará activando el sensor infrarrojo que se está en el protoboard, al acercar a 1mm aprox. una superficie preferiblemente blanca, el sensor digital, a través del micro, cambiará y subirá la bandera del mismo en el código, activando el escudo, sin embargo, tanto el escudo como la vida tienen 5 puntos cada uno, al perder todos los puntos de escudo por cada disparo recibido, no se podrá cubrir con el escudo y los disparos recibidos serán pérdida de puntos directamente. 
+
+*   SerialEvent: Este módulo se utilizó para poder establecer comunicación entre el Hardware (sensores, Microprocesador, CodeWarraior, etc) con el lenguaje de alto nivel. Para esto se utilizó la librería de Puerto serial de Processing.
+`import processing.serial.*; `
+
+
 
