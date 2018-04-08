@@ -31,7 +31,8 @@ En este módulo se hace el dibujo de todo el juego, aquí, y en el código anexo
 
 Para colaborar con la sensibilidad del movimiento de la mira y debido a que los valores recibidos del acelerómetro son un poco inestables, se implementó una especie de filtro digital, el cual va a sumar 25 valores consecutivos leídos por puerto serial de los canales del acelerómetro y luego dividir el resultado entre 25, de esta manera si se recibe algún pico de valor, éste se verá filtrado y de esta manera se logra mantener un poco más estable el movimiento de la mira.
 
-`if (val1Buffer.size() != 0 && val2Buffer.size() != 0) {
+`
+if (val1Buffer.size() != 0 && val2Buffer.size() != 0) {
        
         j++;
 
