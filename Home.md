@@ -1,0 +1,1 @@
+Implementación de un juego de tipo "Shooter" a través de el DEMOQE128.
