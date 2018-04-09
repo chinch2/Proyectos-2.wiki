@@ -1,26 +1,32 @@
 
 ***
 
-#Adquisición 
-Para poder adquirir los datos por puerto serial al computador, fue necesario acondicionar la señal de los sensores para que éstos suministraran la data de forma adecuada al ADC del micro, protegiendo a su vez el DEMOQE de algún sobre-voltaje. Para esto se diseñaron un par de canales de acondicionamiento analógico y uno digital, encargados de que a la entrada de los pines de conexión del micro no se tuvieran más de 3V, provenientes de la señal de los sensores.
+# Acondicionamiento
+Para poder adquirir los datos por puerto serial, fue necesario acondicionar la señal de los sensores para que éstos suministraran la data de forma adecuada al ADC del micro, protegiendo a su vez el DEMOQE de algún sobre-voltaje. Para esto se diseñaron un par de canales de acondicionamiento analógico y uno digital, encargados de que a la entrada de los pines de conexión del micro no se tuvieran más de 3V, provenientes de la señal de los sensores.
+
+///Añadir imágenes de los circuitos////
 
 ***
 
-#Fuentes 
+# Fuentes 
 Para la alimentación de los canales de acondicionamiento (así como para la alimentación de los sensores), se utilizaron dos fuentes reguladoras de voltaje DC-DC, las cuales son aliementadas directamente de un equipo pre-regulador que se conecta a la linea central (110V), y que a su vez están protegidas por un diodo schottky. Las fuentes usadas fueron las siguientes: 
 
 1. Una fuente que entrega 5 voltios, usada para las alimentación del LM324(Canales analógicos), del 74LS04(Canal digital) y del sensor TCRT1000 (FotoEmisor - FotoTransistor).
  
 2. Una fuente que entrega 3 voltios usada para alimentar al sensor MMA6261Q (Acelerometro).
 
-# Componentes
+///Añadir imágenes de las fuentes////
 
-## * Diodo Schottky
+A continuación se citaran los componentes usados para la construcción de dichas fuentes:
+
+***
+
+## *Diodo Schottky
 El diodo Schottky 1N5819 nos permite proteger la entrada de las fuentes en caso de aplicar un voltaje inverso, de esta manera podemos estar seguros que en caso de un descuido se dañen los equipos del laboratorio, y además permite asegurar que la corriente máxima sea de 1 A, evitándonos así excesos de potencia.
 
 ***
 
-## * Fuente regulada de 5 Voltios
+## *Fuente regulada de 5 Voltios
 Para esta fuente usamos el circuito integrado LM2940-5, con el siguiente tipo de encapsulado: 
 
 
@@ -33,7 +39,7 @@ Aquí podemos observar el diagrama del montaje para cualquiera de los chips de l
 
 ***
 
-## Fuente regulada de 3 Voltios
+## *Fuente regulada de 3 Voltios
 Para la conexión y posterior uso de esta fuente usamos el circuito integrado LM317. El circuito integrado LM317 funciona como un regulador de voltaje estricto positivo que puede ajustarse. El chip, fabricado por Texas Instruments, tiene la capacidad de suministrar 1.5 A en un rango 1.25 V a 37 V, cuenta con una regulación de línea de 0.01% y de carga de 0.1%, tenemos un limitador de corriente, y protección de recalentamiento térmico.
 
 En las siguintes figuras observamos el circuito que se conectó utilizando el integrado y la configuración de pines del mismo. Se utilizaron condensadores y resistencias de valores C1 = 10 uF C2= 10 uF R1 = 350 Ohm R2 = 240 Ohm.
@@ -41,9 +47,3 @@ En las siguintes figuras observamos el circuito que se conectó utilizando el in
 ![](https://www.robomart.com/image/catalog/RM0057/01.png)
 
 ***
-
-# Montaje del Circuito
-
-
-
-
