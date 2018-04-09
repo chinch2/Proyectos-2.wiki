@@ -6,8 +6,6 @@
 
 [Fuentes y Adquisición](https://github.com/chinch2/Proyectos-2/wiki/Fuentes)
 
-[Adquisición de Señales](https://github.com/chinch2/Proyectos-2/wiki/Adquisici%C3%B3n-de-se%C3%B1ales)
-
 [Sensores](https://github.com/chinch2/Proyectos-2/wiki/Sensores)
 
 
