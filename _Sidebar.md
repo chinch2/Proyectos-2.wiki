@@ -1,6 +1,6 @@
 # Descripción
 
-[Home](https://github.com/chinch2/Proyectos-2/wiki)
+[Titulo y Descripción](https://github.com/chinch2/Proyectos-2/wiki/Titulo-y-Descripci%C3%B3n)
 
 ## Hardware
 
