@@ -2,7 +2,7 @@
 ***
 
 # Acondicionamiento
-Para poder adquirir los datos por puerto serial, fue necesario acondicionar la señal de los sensores para que éstos suministraran la data de forma adecuada al ADC del micro, protegiendo a su vez el DEMOQE de algún sobre-voltaje. Para esto se diseñaron un par de canales de acondicionamiento analógico y uno digital, encargados de que a la entrada de los pines de conexión del micro no se tuvieran más de 3V, provenientes de la señal de los sensores.
+Para poder adquirir los datos por puerto serial, fue necesario acondicionar la señal de los sensores para que éstos suministraran la data de forma adecuada al ADC del micro, protegiendo a su vez el DEMOQE de algún sobre-voltaje. Para esto se diseñaron un par de canales de acondicionamiento analógico y uno digital, encargados de que a la entrada de los pines de conexión del micro no se tuvieran más de 3V, provenientes de la señal de los sensores. A continuación se muestra el esquemático a implementar en el protoboard, junto con el montaje pertinente realizado:
 
 ///Añadir imágenes de los circuitos////
 
@@ -47,3 +47,5 @@ En las siguintes figuras observamos el circuito que se conectó utilizando el in
 ![](https://www.robomart.com/image/catalog/RM0057/01.png)
 
 ***
+
+A continuación se muestra el esquemático a implementar en el protoboard, junto con el montaje pertinente realizado:
