@@ -1,1 +1,1 @@
-Se utilizó un circuito de acondicionamiento que consa de 2 fuentes, una para los canales analógicos y otra para los canales digitales.
+Vacio
