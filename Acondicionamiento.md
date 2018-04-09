@@ -1,9 +1,11 @@
-Para poder introducir datos por puerto serial al computador, fue necesario acondicionar la señal de los sensores para que éstos suministraran la data de forma adecuada al ADC del micro, protegiendo a su vez el DEMOQE de algún sobre-voltaje. Para esto se diseñaron un par de canales de acondicionamiento analógico y uno digital, encargados de que a la entrada de los pines de conexión del micro no se tengan más de 3V, provenientes de la señal de los sensores.
+# Fuentes y Adquisición 
+Para poder adquirir los datos por puerto serial al computador, fue necesario acondicionar la señal de los sensores para que éstos suministraran la data de forma adecuada al ADC del micro, protegiendo a su vez el DEMOQE de algún sobre-voltaje. Para esto se diseñaron un par de canales de acondicionamiento analógico y uno digital, encargados de que a la entrada de los pines de conexión del micro no se tuvieran más de 3V, provenientes de la señal de los sensores.
 
-Para alimentar estos canales de acondicionamiento se utilizaron dos fuentes reguladas, las cuales reciben su voltaje directamente de un equipo pre-regulador que se conecta a la linea central (110V), y que a su vez están protegidas por un diodo schottky. Las fuentes usadas fueron las siguientes: 
+Para la alimentación de los canales de acondicionamiento (así como para la alimentación de los sensores), se utilizaron dos fuentes reguladas, las cuales reciben su voltaje directamente de un equipo pre-regulador que se conecta a la linea central (110V), y que a su vez están protegidas por un diodo schottky. Las fuentes usadas fueron las siguientes: 
 
-1. Una fuente que entrega 5 voltios usada para las alimentación del LM324(Canales analógicos) y del 74LS04(Canal digital). 
-2. Una fuente que entrega 3 voltios. 
+1. Una fuente que entrega 5 voltios, usada para las alimentación del LM324(Canales analógicos), del 74LS04(Canal digital) y del sensor TCRT1000 (FotoEmisor - FotoTransistor).
+ 
+2. Una fuente que entrega 3 voltios usada para alimentar al sensor MMA6261Q (Acelerometro).
 
 # Componentes
 
