@@ -19,7 +19,7 @@ Datasheet del sensor:
 
 # Sensor Infrarrojo 
 
-[[/Image/fotosensor1.jpeg]|width=350px]]
+[[/Image/fotosensor1.jpeg|width=350px]]
 [[/Image/fotosensor2.jpeg|width=350px]]
 
 Boceto de la Bitácora para los pinens y el modelo circuital del Fotosensor:
