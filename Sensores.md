@@ -1,6 +1,6 @@
 # Acelerómetro de 2 ejes (MMA6200Q SERIES EVAL BOARD)
 
-[[/Image/acelerometro.jpeg]]
+/width=55[[/Image/acelerometro.jpeg]]
 
 Boceto de la Bitácora para los pines del Acelerómetro:
 
