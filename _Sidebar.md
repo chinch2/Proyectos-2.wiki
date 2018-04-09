@@ -4,10 +4,8 @@
 
 ## Hardware
 
-[Fuentes y Adquisición](https://github.com/chinch2/Proyectos-2/wiki/Fuentes)
-
 [Sensores](https://github.com/chinch2/Proyectos-2/wiki/Sensores)
-
+[Acondicionamiento y Adquisición de Señales](https://github.com/chinch2/Proyectos-2/wiki/Acondicionamiento-y-Adquisici%C3%B3n-de-Se%C3%B1ales)
 
 ## Software
 
