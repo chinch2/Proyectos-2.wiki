@@ -1,6 +1,8 @@
 # Fuentes y Adquisición 
 Para poder adquirir los datos por puerto serial al computador, fue necesario acondicionar la señal de los sensores para que éstos suministraran la data de forma adecuada al ADC del micro, protegiendo a su vez el DEMOQE de algún sobre-voltaje. Para esto se diseñaron un par de canales de acondicionamiento analógico y uno digital, encargados de que a la entrada de los pines de conexión del micro no se tuvieran más de 3V, provenientes de la señal de los sensores.
 
+***
+
 Para la alimentación de los canales de acondicionamiento (así como para la alimentación de los sensores), se utilizaron dos fuentes reguladoras de voltaje DC-DC, las cuales son aliementadas directamente de un equipo pre-regulador que se conecta a la linea central (110V), y que a su vez están protegidas por un diodo schottky. Las fuentes usadas fueron las siguientes: 
 
 1. Una fuente que entrega 5 voltios, usada para las alimentación del LM324(Canales analógicos), del 74LS04(Canal digital) y del sensor TCRT1000 (FotoEmisor - FotoTransistor).
