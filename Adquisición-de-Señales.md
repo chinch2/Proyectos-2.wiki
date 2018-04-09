@@ -4,6 +4,8 @@
 # Acondicionamiento
 Para poder adquirir los datos por puerto serial, fue necesario acondicionar la señal de los sensores para que éstos suministraran la data de forma adecuada al ADC del micro, protegiendo a su vez el DEMOQE de algún sobre-voltaje. Para esto se diseñaron un par de canales de acondicionamiento analógico y uno digital, encargados de que a la entrada de los pines de conexión del micro no se tuvieran más de 3V, provenientes de la señal de los sensores. A continuación se muestra el esquemático a implementar en el protoboard, junto con el montaje pertinente realizado:
 
+A continuación se citaran los componentes usados para la construcción de dichos canales de acondicionamiento:
+
 ///Añadir imágenes de los circuitos////
 
 ***
@@ -14,8 +16,6 @@ Para la alimentación de los canales de acondicionamiento (así como para la ali
 1. Una fuente que entrega 5 voltios, usada para las alimentación del LM324(Canales analógicos), del 74LS04(Canal digital) y del sensor TCRT1000 (FotoEmisor - FotoTransistor).
  
 2. Una fuente que entrega 3 voltios usada para alimentar al sensor MMA6261Q (Acelerometro).
-
-///Añadir imágenes de las fuentes////
 
 A continuación se citaran los componentes usados para la construcción de dichas fuentes:
 
@@ -49,3 +49,5 @@ En las siguintes figuras observamos el circuito que se conectó utilizando el in
 ***
 
 A continuación se muestra el esquemático a implementar en el protoboard, junto con el montaje pertinente realizado:
+
+///Añadir imágenes de las fuentes////
