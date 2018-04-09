@@ -18,7 +18,7 @@ Para esta fuente usamos el circuito integrado LM2940-5, con el siguiente tipo de
 
 ![](http://www.piclist.com/images/www/hobby_elec/gif/pic6_a352_2.gif)
 
-Es un regulador de la familia LM2940-N de Texas Instruments, puede generar una salida de hasta 1 A con una caída de 0.5V. Para el modelo de LM2940-5, tenemos una salida fija de 5 V.
+Este regulador de la familia LM2940-N de Texas Instruments, puede generar una salida de hasta 1 A con una caída de 0.5V. Para el modelo de LM2940-5, tenemos una salida fija de 5 V.
 Aquí podemos observar el diagrama del montaje para cualquiera de los chips de la familia LM2940, se utilizan condensadores de 10 uF y para obtener el otro valor utilizamos dos condensadores en paralelo, uno electrolítico y otro cerámico, de esta manera podemos reducir enormemente el Ripple de salida a un menor costo y asi, tener una mejor señal de salida.
 
 ![](https://moderndevice.com/wp-content/uploads/images/products/lm2.jpg)
