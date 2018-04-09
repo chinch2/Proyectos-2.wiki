@@ -1,6 +1,6 @@
 # Acelerómetro de 2 ejes (MMA6200Q SERIES EVAL BOARD)
 
-/width=55[[/Image/acelerometro.jpeg]]
+[[/Image/acelerometro.jpeg|width=350px]]
 
 Boceto de la Bitácora para los pines del Acelerómetro:
 
@@ -19,8 +19,8 @@ Datasheet del sensor:
 
 # Sensor Infrarrojo 
 
-[[/Image/fotosensor1.jpeg]]
-[[/Image/fotosensor2.jpeg]]
+[[/Image/fotosensor1.jpeg]|width=350px]]
+[[/Image/fotosensor2.jpeg|width=350px]]
 
 Boceto de la Bitácora para los pinens y el modelo circuital del Fotosensor:
 
