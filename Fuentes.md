@@ -1,9 +1,11 @@
-Para poder introducir datos por serial al software es necesario primero condicionar los sensores para éstos poder suministrar los datos, protegiendo el DEMOQE de algún sobre voltaje, para esto se conectaron dos fuentes de alimentación básicas, de manera que a la entrada de los pines de conexión del micro no se tengan más de 3V, alimentando los sensores pero regulando su voltaje de salida de datos a un voltaje menor igual a 3V, voltaje máximo que se le puede pasar al DEMOQE.
+Para poder introducir datos por puerto serial al computador, es necesario primero acondicionar la señal de los sensores para que éstos puedan suministrar la data de forma adecuada al ADC del micro, protegiendo a su vez el DEMOQE de algún sobre-voltaje, para esto se diseñaron un par de canales de adquisición analogicos y uno digital, encargados de que a la entrada de los pines de conexión del micro no se tengan más de 3V provenientes de la señal de los sensores.
 
-Para este proyecto se utilizaron dos fuentes reguladas, las cuales están protegidas por un diodo schottky, una de éstas regula 5 voltios y es usada para las alimentaciones de los canales de adquisición, la otra fuente regula 3 voltios y ésta alimenta uno de los sensores, en este caso el acelerómetro.
+Para estos canales de adquisición se utilizaron dos fuentes reguladas, las cuales están protegidas por un diodo schottky, una de éstas entrega 5 voltios y es usada para las alimentacion del TCRT1000(Sensor Infrarrojo), y la otra fuente entrega 3 voltios y es usada para alimentar al MMA6261Q(Acelerometro).
 # Componentes
+
 ## * Diodo Schottky
-El diodo Schottky 1N5819 nos permite proteger la entrada de los reguladores en caso de aplicar un voltaje inverso, de esta manera podemos estar seguros que en caso de un descuido dañemos los equipos del laboratorio, y además nos permite asegurarnos que la corriente máxima sea de 1 A, evitándonos así excesos de potencia.
+El diodo Schottky 1N5819 nos permite proteger la entrada de las fuentes en caso de aplicar un voltaje inverso, de esta manera podemos estar seguros que en caso de un descuido se dañen los equipos del laboratorio, y además permite asegurar que la corriente máxima sea de 1 A, evitándonos así excesos de potencia.
+
 ## * Fuente regulada de 5 Voltios
 Para esta fuente usamos el circuito integrado LM2940-5, con el tupo de encapsulado que se puede ver en la figura 
 
