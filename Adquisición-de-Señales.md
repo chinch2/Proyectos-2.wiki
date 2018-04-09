@@ -6,7 +6,8 @@ Para poder adquirir los datos por puerto serial, fue necesario acondicionar la s
 
 A continuación se citaran los componentes usados para la construcción de dichos canales de acondicionamiento:
 
-///Añadir imágenes de los circuitos////
+[[/Image/montajecircuito.jpeg]]
+[[/Image/montajeadquisicion.jpeg]]
 
 ***
 
@@ -50,4 +51,4 @@ En las siguintes figuras observamos el circuito que se conectó utilizando el in
 
 A continuación se muestra el esquemático a implementar en el protoboard, junto con el montaje pertinente realizado:
 
-///Añadir imágenes de las fuentes////
+[[/Image/montajefuentes.jpeg]]
