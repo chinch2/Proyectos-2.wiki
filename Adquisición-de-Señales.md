@@ -11,6 +11,16 @@ A continuación se citaran los componentes usados para la construcción de dicho
 
 ***
 
+A continuación mostraremos los bocetos realizados en la bitácora de los montajes realizados en el circuito mostrado arriba.
+Para la adquisición de los sensores Analógicos:
+
+[[/Image/bitacora2sensoresanalogicos.jpeg]]
+
+Para la adquisición de los sensores Digitales:
+
+[[/Image/bitacora1sensoresdigitales.jpeg]]
+
+
 # Fuentes 
 Para la alimentación de los canales de acondicionamiento (así como para la alimentación de los sensores), se utilizaron dos fuentes reguladoras de voltaje DC-DC, las cuales son aliementadas directamente de un equipo pre-regulador que se conecta a la linea central (110V), y que a su vez están protegidas por un diodo schottky. Las fuentes usadas fueron las siguientes: 
 
@@ -46,6 +56,11 @@ Para la conexión y posterior uso de la fuente de 3V usamos el circuito integrad
 En las siguintes figuras observamos el circuito que se conectó utilizando el integrado y la configuración de pines del mismo. Se utilizaron condensadores y resistencias de valores C1 = 10 uF C2= 10 uF R1 = 350 Ohm R2 = 240 Ohm.
 
 ![](https://www.robomart.com/image/catalog/RM0057/01.png)
+
+Boceto de la bitácora para el circuito de las fuentes de 5 V y 3 v:
+
+[[/Image/bitacora3fuentes.jpeg]]
+
 
 ***
 
