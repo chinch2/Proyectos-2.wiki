@@ -21,13 +21,13 @@ A continuación se citaran los componentes usados para la construcción de dicha
 
 ***
 
-## *Diodo Schottky
+## *Diodo Schottky 1N5819
 El diodo Schottky 1N5819 nos permite proteger la entrada de las fuentes en caso de aplicar un voltaje inverso, de esta manera podemos estar seguros que en caso de un descuido se dañen los equipos del laboratorio, y además permite asegurar que la corriente máxima sea de 1 A, evitándonos así excesos de potencia.
 
 ***
 
-## *Fuente regulada de 5 Voltios
-Para esta fuente usamos el circuito integrado LM2940-5, con el siguiente tipo de encapsulado: 
+## *LM2940-5
+Para esta la fuente de 5V se uso el circuito integrado LM2940-5, con el siguiente tipo de encapsulado: 
 
 
 ![](http://www.piclist.com/images/www/hobby_elec/gif/pic6_a352_2.gif)
@@ -39,8 +39,8 @@ Aquí podemos observar el diagrama del montaje para cualquiera de los chips de l
 
 ***
 
-## *Fuente regulada de 3 Voltios
-Para la conexión y posterior uso de esta fuente usamos el circuito integrado LM317. El circuito integrado LM317 funciona como un regulador de voltaje estricto positivo que puede ajustarse. El chip, fabricado por Texas Instruments, tiene la capacidad de suministrar 1.5 A en un rango 1.25 V a 37 V, cuenta con una regulación de línea de 0.01% y de carga de 0.1%, tenemos un limitador de corriente, y protección de recalentamiento térmico.
+## *LM317
+Para la conexión y posterior uso de la fuente de 3V usamos el circuito integrado LM317. El circuito integrado LM317 funciona como un regulador de voltaje estricto positivo que puede ajustarse. El chip, fabricado por Texas Instruments, tiene la capacidad de suministrar 1.5 A en un rango 1.25 V a 37 V, cuenta con una regulación de línea de 0.01% y de carga de 0.1%, tenemos un limitador de corriente, y protección de recalentamiento térmico.
 
 En las siguintes figuras observamos el circuito que se conectó utilizando el integrado y la configuración de pines del mismo. Se utilizaron condensadores y resistencias de valores C1 = 10 uF C2= 10 uF R1 = 350 Ohm R2 = 240 Ohm.
 
