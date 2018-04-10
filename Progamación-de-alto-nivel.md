@@ -64,4 +64,3 @@ if (val1Buffer.size() != 0 && val2Buffer.size() != 0) {
 
 A continuación se presenta el diagrama de flujo donde se explica de manera resumida el comportamiento global del código, a través de los módulos explicados anteriormente:
 
-[[/Image/diagramadejuego.png]] 
