@@ -68,4 +68,4 @@ Aquí se muestran los códigos utilizados en el CodeWarrior de bajo nivel los cu
 Aquí el diagrama de flujo que representa el comportamiento del código, en la explicación del protocolo se ilustró el ejemplo de 2 bytes, pero en este proyecto se implementó un byte por canal, se realizó la lectura de 2 pines del ADC (potenciómetro PTA0 y PTA1 como dos señales analógicas) y un pin digital (sensor infrarrojo) junto con un botón del micro para las dos señales digitales.
 
 
-[[/Image/diagramadeflujo.jpg]]
+[[/Image/Diagramadeflujo.jpg]] 
