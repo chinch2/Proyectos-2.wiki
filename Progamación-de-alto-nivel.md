@@ -62,5 +62,5 @@ if (val1Buffer.size() != 0 && val2Buffer.size() != 0) {
 *   SerialEvent: Este módulo se utilizó para poder establecer comunicación entre el Hardware (sensores, Microprocesador, CodeWarraior, etc) con el lenguaje de alto nivel. Para esto se utilizó la librería de Puerto serial de Processing.
 `import processing.serial.*; `
 
-
+A continuación se presenta el diagrama de flujo donde se explica de manera resumida el comportamiento global del código, a través de los módulos explicados anteriormente:
 
